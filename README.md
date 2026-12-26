@@ -12,6 +12,7 @@ Streamlit dashboard for checking recent Solana wallet signatures, scoring risk w
 ## Project Structure
 - `app.py` — Streamlit UI, RPC call, metrics, tables, and history view.
 - `analyzer.py` — SQLite init/query helpers, risk scoring, memo flagging, and DataFrame formatting.
+- `db.py` — Standalone database setup/helper module.
 - `wallets_history.db` — Local SQLite database (auto-created on first run; safe to ignore/reset).
 
 ## Quick Start
